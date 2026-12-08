@@ -6,18 +6,66 @@
     <title>Quote Saver</title>
   </head>
   <body>
-    <ul class="quote-grid" id="saved-quotes-list">
-      <li>
-        <figure class="quote-card">
-          <blockquote>
-            <p>Simplicity is the ultimate sophistication.</p>
+    <main class="app">
+      <section class="quote-generator" aria-labelledby="generator-heading">
+        <h1 id="generator-heading">Daily Quote</h1>
+
+        <figure class="quote-card quote-card--featured">
+          <blockquote id="current-quote-text">
+            <p>Click "New Quote" to load inspiration.</p>
           </blockquote>
-          <figcaption>— <cite>Leonardo da Vinci</cite></figcaption>
-          <button type="button" class="remove-btn" aria-label="Remove quote">
-            Remove
-          </button>
+          <figcaption id="current-quote-author">
+            — <cite>Unknown</cite>
+          </figcaption>
         </figure>
-      </li>
-    </ul>
+
+        <div class="quote-actions">
+          <button type="button" id="new-quote-btn">New Quote</button>
+          <button type="button" id="save-quote-btn">Save Quote</button>
+        </div>
+
+        <p
+          class="status-message"
+          id="status-message"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+
+      <section class="saved-quotes" aria-labelledby="saved-heading">
+        <h2 id="saved-heading">Saved Quotes</h2>
+
+        <ul class="quote-grid" id="saved-quotes-list">
+          <li>
+            <figure class="quote-card">
+              <blockquote>
+                <p>Simplicity is the ultimate sophistication.</p>
+              </blockquote>
+              <figcaption>— <cite>Leonardo da Vinci</cite></figcaption>
+              <button
+                type="button"
+                class="remove-btn"
+                aria-label="Remove quote"
+              >
+                Remove
+              </button>
+            </figure>
+          </li>
+          <li>
+            <figure class="quote-card">
+              <blockquote><p>Stay hungry, stay foolish.</p></blockquote>
+              <figcaption>— <cite>Steve Jobs</cite></figcaption>
+              <button
+                type="button"
+                class="remove-btn"
+                aria-label="Remove quote"
+              >
+                Remove
+              </button>
+            </figure>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
